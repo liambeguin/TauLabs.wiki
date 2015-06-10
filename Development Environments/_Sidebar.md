@@ -1,4 +1,5 @@
 * [Development Environments](Development-Environments)
-* [[Linux]] 
-* [[OSX]] 
-* [[Windows]] 
+* [Linux - Debian](Devlopment-Linux-Debian-setup)
+* [Linux - RedHat](Devlopment-Linux-RedHat-setup)
+* [OSX](Devlopment-OSX-setup)
+* [Windows](Devlopment-Windows-Setup) 
