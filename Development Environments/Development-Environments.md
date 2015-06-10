@@ -1,7 +1,8 @@
 # Development Environments #
 
 The following pages provide OS-specific instructions for setting up a development environment:
-* [[Linux|Development Linux setup]]
+* [[Linux - Debian|Development Linux setup]]
+* [[Linux - RedHat|Development Linux setup]]
 * [[Mac OSX|Development OSX setup]]
 * [[Windows|Development Windows setup]]
 * [[Virtual machine|Development virtual machine]]
