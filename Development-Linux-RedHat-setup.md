@@ -148,8 +148,6 @@ To run the GCS after building it:
 
 **Note:** You should never need to run the GCS as root.
 
-# The following sections need to be tested
-
 ## ARM Cross-Compiler Toolchain ##
 
 **This step is only required if you plan to build new firmware for one of the flight controllers or modems**. It might also come in handy if you want to test any modifications made to code shared between the GCS and the boards.
@@ -160,7 +158,7 @@ Install ARM tools:
 
 	make arm_sdk_install
 
-## Android GCS Tools ##
+## :warning: To Be Tested :warning: Android GCS Tools ##
 
 **This step is only required if you plan to build the TauLabs Android GCS app.**
 
@@ -181,7 +179,7 @@ If you run the following command you should see the target "Google Inc.:Google A
 
 	./tools/android-sdk-linux/tools/android list targets
 
-## OpenOCD Debugger for STLink v2 ##
+## :warning: To Be Tested :warning: OpenOCD Debugger for STLink v2 ##
 
 **This step is only required if you are a developer and you plan to develop (and debug) code for the flight controllers or modems**.  This is a tool that will allow you to attach gdb (or eclipse) to the board so that you can halt and single step the firmware running on the board.
 
