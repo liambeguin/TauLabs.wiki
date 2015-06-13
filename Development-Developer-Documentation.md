@@ -10,6 +10,9 @@
 * [[GCS Development FAQ|Development-Gcs-FAQ]]
 * [[Coding standards|Development-Coding-standards]]
 * [[Pull Requests Policy|Development-Pull-Requests-Policy]]
+* [[Writing a GCS plugin|Development-GCS-Plugin]]
+* [[Writing a Flight Module|Development-Flight-Module]]
+* [[Writing a Flight Library|Development-Flight-Library]]
 
 ## Hardware specific/platform specific
 
